@@ -1,0 +1,255 @@
+Order ID,Order Date,Customer,Country,Product,Qty,Unit Price,Total
+SO-10185,05/11/2026,kestrel outdoor,DE,USB-C Hub,8,39.50,316.00
+SO-10004,25/08/2026,Kestrel Outdoor,Germany,LAPTOP STAND,3,54.00,USD 162.00
+SO-10081,"Aug 02, 2026",Orbit Labs ,USA,Laptop Stand,12,USD 54.00,648.00
+SO-10084,"Nov 30, 2026",NORTHWIND TRADERS,us,WEBCAM HD,7,64.75,USD 453.25
+SO-10044,10/09/2026,kestrel outdoor,germany,LAPTOP STAND,2,USD 54.00,108.00
+SO-10130,04/07/2026,NORTHWIND TRADERS,United States,Wireless Mouse,,$24.90,USD 74.70
+SO-10236,2026-10-07,BLUE HARBOR CAFE,United Kingdom,WIRELESS MOUSE,5,USD 24.90,124.50
+SO-10051,"Oct 30, 2026",Riverside Books,UK,USB-C HUB,9,USD 39.50,355.50
+SO-10100,01/09/2026,MAPLE & PINE STUDIO,Canada,MECHANICAL KEYBOARD,8,$89.99,$719.92
+SO-10176,"Oct 16, 2026",Northwind Traders.,USA,Wireless Mouse,4,24.90,99.60
+SO-10213,"Oct 24, 2026", northwind traders,USA,Mechanical Keyboard,,89.99,809.91
+SO-10125,13/10/2026,Maple & Pine Studio,canada,WIRELESS MOUSE,8,$24.90,199.20
+SO-10229,30/10/2026,orbit labs,USA,USB-C HUB,7,USD 39.50,USD 276.50
+SO-10087,2026-09-13,Maple & Pine Studio,CA, webcam hd ,8,USD 64.75,518.00
+SO-10178,"Aug 17, 2026",Blue Harbor Cafe,U.K.,WEBCAM HD,7,64.75,453.25
+SO-10022,"Jul 19, 2026",NORTHWIND TRADERS,United States, wireless mouse ,6,24.90,$149.40
+SO-10088,"Nov 28, 2026",NORTHWIND TRADERS,us,USB-C Hub,5,$39.50,$197.50
+SO-10150,"Sep 19, 2026",Northwind Traders.,us, mechanical keyboard ,2,89.99,USD 179.98
+SO-10152,"Oct 11, 2026",Blue Harbor Cafe,United Kingdom,MECHANICAL KEYBOARD,10,USD 89.99,$899.90
+SO-10146,30/07/2026,Kestrel  Outdoor,Germany,USB-C HUB,9,39.50,USD 355.50
+SO-10233,"Aug 11, 2026",BLUE HARBOR CAFE,U.K.,WIRELESS MOUSE,6,$24.90,149.40
+SO-10128,2026-11-22,Kestrel Outdoor,germany,USB-C Hub,3,$39.50,$118.50
+SO-10055,2026-10-25,Orbit Labs ,United States,USB-C HUB,2,39.50,79.00
+SO-10209,28/10/2026,blue harbor cafe ,United Kingdom,Mechanical Keyboard,9,89.99,809.91
+SO-10155,"Nov 22, 2026",BLUE HARBOR CAFE,U.K., mechanical keyboard ,8,USD 89.99,USD 719.92
+SO-10065,2026-09-28, Riverside Books,UK, webcam hd ,1,64.75,64.75
+SO-10038,2026-09-24,kestrel outdoor,DE,Wireless Mouse,1,24.90,24.90
+SO-10167,"Aug 12, 2026",BLUE HARBOR CAFE,UK,USB-C HUB,3,USD 39.50,$118.50
+SO-10099,2026-10-27,NORTHWIND TRADERS,us, usb-c hub ,2,USD 39.50,USD 79.00
+SO-10205,21/10/2026,Riverside books,united kingdom,Wireless Mouse,3,USD 24.90,$74.70
+SO-10159,"Oct 30, 2026",Orbit Labs,USA,USB-C HUB,6,39.50,USD 237.00
+SO-10085,"Nov 23, 2026",Orbit Labs,USA,Mechanical Keyboard,5,$89.99,USD 449.95
+SO-10135,"Oct 25, 2026",orbit labs,United States,Webcam HD,5,64.75,$323.75
+SO-10148,02/07/2026,kestrel outdoor,DE,Laptop Stand,2,$54.00,108.00
+SO-10003,26/08/2026, Riverside Books,united kingdom,Webcam HD,7,$64.75,453.25
+SO-10147,2026-07-15,NORTHWIND TRADERS,United States,USB-C Hub,7,$39.50,USD 276.50
+SO-10172,2026-10-15,Maple and Pine Studio,canada,LAPTOP STAND,1,$54.00,54.00
+SO-10111,2026-11-27,Orbit Labs,United States, usb-c hub ,8,USD 39.50,316.00
+SO-10160,2026-08-14,Riverside Books,united kingdom,WIRELESS MOUSE,9,$24.90,USD 224.10
+SO-10227,2026-09-08,Orbit Labs,USA,Laptop Stand,9,54.00,$486.00
+SO-10175,"Aug 08, 2026",Northwind Traders.,USA,LAPTOP STAND,4,$54.00,USD 216.00
+SO-10120,2026-10-02,BLUE HARBOR CAFE,UK,MECHANICAL KEYBOARD,9,89.99,809.91
+SO-10052,2026-08-20,Blue Harbor Cafe,UK,Laptop Stand,4,54.00,216.00
+SO-10199,2026-11-28,Blue Harbor Café,United Kingdom, webcam hd ,11,64.75,712.25
+SO-10093,"Oct 20, 2026",Kestrel  Outdoor,Germany,USB-C HUB,10,USD 39.50,395.00
+SO-10114,"Oct 06, 2026",Maple and Pine Studio,canada,WIRELESS MOUSE,4,USD 24.90,99.60
+SO-10221,"Oct 29, 2026",MAPLE & PINE STUDIO,Canada, webcam hd ,10,$64.75,$647.50
+SO-10138,"Jul 25, 2026", northwind traders,U.S., wireless mouse ,7,24.90,USD 174.30
+SO-10023,"Nov 24, 2026",Orbit Labs ,USA,USB-C HUB,12,39.50,$474.00
+SO-10042,02/09/2026,Riverside Books,UK,LAPTOP STAND,7,54.00,378.00
+SO-10143,2026-11-13,BLUE HARBOR CAFE,United Kingdom,WIRELESS MOUSE,2,USD 24.90,$49.80
+SO-10030,"Jul 13, 2026",Riverside books,UK,Laptop Stand,1,54.00,$54.00
+SO-10067,"Aug 12, 2026",MAPLE & PINE STUDIO,canada, laptop stand ,6,54.00,$324.00
+SO-10214,2026-10-02,Kestrel Outdoor,germany, laptop stand ,9,54.00,486.00
+SO-10095,10/07/2026,Riverside Books,united kingdom,MECHANICAL KEYBOARD,9,USD 89.99,809.91
+SO-10200,2026-08-12,Orbit Labs ,USA,USB-C HUB,5,USD 39.50,197.50
+SO-10147,2026-07-15,NORTHWIND TRADERS,United States,USB-C Hub,7,$39.50,USD 276.50
+SO-10232,"Nov 17, 2026",Kestrel  Outdoor,Germany, laptop stand ,,54.00,USD 432.00
+SO-10161,13/10/2026,kestrel outdoor,germany,Laptop Stand,7,USD 54.00,378.00
+SO-10014,"Jul 30, 2026",orbit labs,United States, wireless mouse ,11,USD 24.90,273.90
+SO-10192,17/08/2026,BLUE HARBOR CAFE,U.K.,Wireless Mouse,1,USD 24.90,USD 24.90
+SO-10070,2026-10-03,orbit labs,United States,Mechanical Keyboard,11,89.99,989.89
+SO-10043,28/09/2026,Blue Harbor Café,UK,USB-C Hub,8,$39.50,316.00
+SO-10094,2026-07-27,Kestrel  Outdoor,DE, laptop stand ,11,54.00,USD 594.00
+SO-10073,06/10/2026,Blue Harbor Cafe,United Kingdom,MECHANICAL KEYBOARD,10,$89.99,899.90
+SO-10133,31/10/2026,Riverside books,UK,WIRELESS MOUSE,1,24.90,24.90
+SO-10076,26/08/2026,NORTHWIND TRADERS,United States, wireless mouse ,5,USD 24.90,124.50
+SO-10215,24/09/2026,Northwind Traders.,U.S., wireless mouse ,3,$24.90,USD 74.70
+SO-10002,2026-07-08,Orbit Labs,USA, mechanical keyboard ,1,89.99,$89.99
+SO-10039,"Jul 20, 2026",Orbit Labs,USA,WIRELESS MOUSE,2,$24.90,49.80
+SO-10189,"Aug 06, 2026",orbit labs,United States,USB-C Hub,1,$39.50,39.50
+SO-10092,"Jul 06, 2026",Riverside books,UK,Webcam HD,10,64.75,647.50
+SO-10164,2026-09-23,orbit labs,USA, mechanical keyboard ,11,89.99,USD 989.89
+SO-10028,2026-10-06,Maple and Pine Studio,CA,WIRELESS MOUSE,3,USD 24.90,74.70
+SO-10177,"Aug 31, 2026",Riverside Books,united kingdom,WEBCAM HD,10,64.75,USD 647.50
+SO-10084,"Nov 30, 2026",NORTHWIND TRADERS,us,WEBCAM HD,7,64.75,USD 453.25
+SO-10010,2026-07-17,kestrel outdoor,germany,MECHANICAL KEYBOARD,5,$89.99,449.95
+SO-10184,01/08/2026,Riverside books,united kingdom, laptop stand ,5,54.00,270.00
+SO-10080,"Jul 04, 2026",kestrel outdoor,Germany,USB-C HUB,5,39.50,197.50
+SO-10222,"Oct 31, 2026",Orbit Labs ,United States,Laptop Stand,11,54.00,USD 594.00
+SO-10237,2026-08-30,kestrel outdoor,Germany,LAPTOP STAND,12,USD 54.00,$648.00
+SO-10196,2026-11-04,blue harbor cafe ,U.K., usb-c hub ,4,USD 39.50,158.00
+SO-10007,06/10/2026,Northwind Traders.,United States,USB-C Hub,2,USD 39.50,USD 79.00
+SO-10025,2026-09-25,NORTHWIND TRADERS,U.S.,Mechanical Keyboard,12,89.99,"$1,079.88"
+SO-10112,"Sep 12, 2026",kestrel outdoor,Germany,Wireless Mouse,8,24.90,USD 199.20
+SO-10157,27/10/2026,Orbit Labs,USA,WIRELESS MOUSE,5,USD 24.90,124.50
+SO-10048,"Sep 15, 2026",Riverside books,united kingdom,WIRELESS MOUSE,12,24.90,USD 298.80
+SO-10235,"Oct 11, 2026",Orbit Labs,USA,Laptop Stand,2,54.00,USD 108.00
+SO-10011,2026-09-06,Maple & Pine Studio,canada, mechanical keyboard ,3,USD 89.99,269.97
+SO-10150,"Sep 19, 2026",Northwind Traders.,us, mechanical keyboard ,2,89.99,USD 179.98
+SO-10043,28/09/2026,Blue Harbor Café,UK,USB-C Hub,8,$39.50,316.00
+SO-10027,2026-07-24,Riverside Books,united kingdom,WEBCAM HD,1,64.75,$64.75
+SO-10188,20/10/2026, Riverside Books,UK,Laptop Stand,10,54.00,USD 540.00
+SO-10032,11/11/2026,Maple and Pine Studio,Canada, webcam hd ,10,USD 64.75,$647.50
+SO-10050,2026-09-12,Orbit Labs ,United States,WIRELESS MOUSE,5,24.90,124.50
+SO-10162,07/10/2026,Kestrel  Outdoor,germany, wireless mouse ,9,$24.90,USD 224.10
+SO-10122,"Sep 22, 2026",NORTHWIND TRADERS,USA, webcam hd ,9,64.75,USD 582.75
+SO-10123,2026-08-05,Riverside Books,united kingdom,MECHANICAL KEYBOARD,2,89.99,179.98
+SO-10182,2026-09-14,Northwind Traders,U.S.,Mechanical Keyboard,1,USD 89.99,USD 89.99
+SO-10174,"Aug 05, 2026",Kestrel  Outdoor,DE, mechanical keyboard ,12,89.99,1079.88
+SO-10072,29/11/2026,Maple and Pine Studio,Canada,Mechanical Keyboard,12,USD 89.99,"1,079.88"
+SO-10008,"Jul 19, 2026",Blue Harbor Café,U.K., laptop stand ,12,$54.00,$648.00
+SO-10240,12/11/2026,blue harbor cafe ,UK, webcam hd ,2,64.75,129.50
+SO-10104,06/10/2026, Riverside Books,UK,MECHANICAL KEYBOARD,12,89.99,"$1,079.88"
+SO-10226,"Oct 22, 2026",Kestrel  Outdoor,germany,WIRELESS MOUSE,6,$24.90,$149.40
+SO-10091,"Oct 19, 2026", northwind traders,United States,Webcam HD,1,64.75,$64.75
+SO-10116,"Aug 26, 2026",Blue Harbor Café,U.K.,WEBCAM HD,6,$64.75,388.50
+SO-10169,27/10/2026,Kestrel  Outdoor,germany, webcam hd ,8,64.75,$518.00
+SO-10179,08/10/2026,Maple and Pine Studio,canada,Mechanical Keyboard,1,USD 89.99,89.99
+SO-10193,"Sep 12, 2026",Riverside books,UK,Mechanical Keyboard,4,$89.99,359.96
+SO-10141,27/08/2026,Northwind Traders,United States,Laptop Stand,,$54.00,USD 540.00
+SO-10069,2026-09-01, northwind traders,USA, webcam hd ,12,64.75,USD 777.00
+SO-10201,19/11/2026,Kestrel Outdoor,germany,USB-C HUB,11,39.50,$434.50
+SO-10184,01/08/2026,Riverside books,united kingdom, laptop stand ,5,54.00,270.00
+SO-10124,08/10/2026,blue harbor cafe ,U.K., webcam hd ,3,64.75,$194.25
+SO-10039,"Jul 20, 2026",Orbit Labs,USA,WIRELESS MOUSE,2,$24.90,49.80
+SO-10020,10/11/2026,Maple & Pine Studio,Canada,Laptop Stand,8,54.00,USD 432.00
+SO-10163,06/08/2026, northwind traders,us,Webcam HD,11,64.75,USD 712.25
+SO-10054,2026-07-02,BLUE HARBOR CAFE,UK,USB-C Hub,11,39.50,434.50
+SO-10194,2026-10-22,MAPLE & PINE STUDIO,CA, usb-c hub ,12,USD 39.50,474.00
+SO-10041,2026-08-09,Kestrel Outdoor,Germany,WEBCAM HD,7,64.75,$453.25
+SO-10068,07/07/2026,kestrel outdoor,germany,WIRELESS MOUSE,10,24.90,$249.00
+SO-10190,"Oct 07, 2026",Blue Harbor Cafe,U.K.,Laptop Stand,6,54.00,USD 324.00
+SO-10198,02/08/2026,MAPLE & PINE STUDIO,Canada,WEBCAM HD,2,64.75,USD 129.50
+SO-10086,2026-08-31, Riverside Books,UK,Wireless Mouse,3,24.90,74.70
+SO-10142,2026-09-28,Riverside Books,UK, laptop stand ,6,54.00,324.00
+SO-10217,2026-10-30,Riverside books,united kingdom, webcam hd ,5,64.75,323.75
+SO-10181,"Aug 14, 2026",Orbit Labs ,United States, laptop stand ,11,$54.00,$594.00
+SO-10156,29/10/2026,blue harbor cafe ,United Kingdom, mechanical keyboard ,2,89.99,USD 179.98
+SO-10127,01/08/2026,Maple & Pine Studio,canada,Laptop Stand,4,54.00,216.00
+SO-10110,"Oct 14, 2026",Blue Harbor Café,UK,USB-C Hub,9,39.50,355.50
+SO-10045,26/11/2026,Northwind Traders,USA, laptop stand ,3,54.00,USD 162.00
+SO-10219,"Nov 12, 2026",orbit labs,United States,Mechanical Keyboard,3,$89.99,269.97
+SO-10171,08/09/2026,kestrel outdoor,Germany,WIRELESS MOUSE,3,24.90,$74.70
+SO-10183,30/10/2026,Orbit Labs,USA,MECHANICAL KEYBOARD,9,USD 89.99,809.91
+SO-10106,29/10/2026,Riverside books,united kingdom, usb-c hub ,2,39.50,USD 79.00
+SO-10057,2026-09-12,Maple and Pine Studio,CA,WIRELESS MOUSE,12,24.90,$298.80
+SO-10134,2026-08-07,NORTHWIND TRADERS,United States, laptop stand ,10,USD 54.00,540.00
+SO-10037,"Sep 06, 2026",Riverside books,united kingdom,Laptop Stand,4,54.00,216.00
+SO-10078,"Jul 31, 2026",Kestrel Outdoor,DE,Laptop Stand,4,$54.00,$216.00
+SO-10061,2026-11-02,BLUE HARBOR CAFE,United Kingdom, laptop stand ,7,54.00,$378.00
+SO-10083,2026-07-14,Maple & Pine Studio,canada,WIRELESS MOUSE,10,24.90,$249.00
+SO-10082,2026-08-17,Maple and Pine Studio,CA,Mechanical Keyboard,6,89.99,539.94
+SO-10151,2026-09-22,Northwind Traders.,United States,Mechanical Keyboard,1,89.99,89.99
+SO-10075,2026-11-20,BLUE HARBOR CAFE,U.K., mechanical keyboard ,8,89.99,719.92
+SO-10129,01/07/2026,Kestrel Outdoor,Germany, usb-c hub ,10,USD 39.50,$395.00
+SO-10036,2026-09-06,Riverside Books,UK,WIRELESS MOUSE,3,USD 24.90,$74.70
+SO-10052,2026-08-20,Blue Harbor Cafe,UK,Laptop Stand,4,54.00,216.00
+SO-10228,26/07/2026,Riverside books,united kingdom,USB-C Hub,1,$39.50,39.50
+SO-10053,2026-11-25,MAPLE & PINE STUDIO,canada,MECHANICAL KEYBOARD,11,89.99,989.89
+SO-10060,15/09/2026,Maple and Pine Studio,canada, wireless mouse ,6,$24.90,149.40
+SO-10113,"Oct 17, 2026",Orbit Labs ,United States,LAPTOP STAND,11,$54.00,594.00
+SO-10103,"Aug 31, 2026",Kestrel  Outdoor,Germany,USB-C HUB,12,39.50,USD 474.00
+SO-10225,17/11/2026,Kestrel  Outdoor,DE,Wireless Mouse,10,USD 24.90,249.00
+SO-10063,2026-10-27,Riverside Books,united kingdom,MECHANICAL KEYBOARD,3,USD 89.99,$269.97
+SO-10013,"Oct 17, 2026",Blue Harbor Cafe,United Kingdom,USB-C HUB,11,39.50,USD 434.50
+SO-10154,2026-07-27,Kestrel  Outdoor,Germany,USB-C Hub,4,$39.50,158.00
+SO-10203,25/11/2026,NORTHWIND TRADERS,us, wireless mouse ,11,24.90,273.90
+SO-10195,2026-09-15,orbit labs,USA,WEBCAM HD,5,$64.75,323.75
+SO-10153,"Nov 08, 2026",Kestrel Outdoor,germany, usb-c hub ,2,$39.50,USD 79.00
+SO-10026,2026-10-27,Maple & Pine Studio,CA, usb-c hub ,5,39.50,197.50
+SO-10218,"Jul 07, 2026",Orbit Labs ,United States, laptop stand ,12,$54.00,648.00
+SO-10053,2026-11-25,MAPLE & PINE STUDIO,canada,MECHANICAL KEYBOARD,11,89.99,989.89
+SO-10062,2026-11-14,Maple and Pine Studio,canada, usb-c hub ,10,39.50,395.00
+SO-10005,"Jul 12, 2026",Kestrel  Outdoor,germany,Webcam HD,5,64.75,323.75
+SO-10158,"Nov 30, 2026",Riverside books,united kingdom, wireless mouse ,10,24.90,249.00
+SO-10206,27/09/2026,Kestrel Outdoor,DE, laptop stand ,12,54.00,USD 648.00
+SO-10216,"Oct 09, 2026",orbit labs,United States, laptop stand ,3,USD 54.00,162.00
+SO-10029,2026-11-02,Riverside Books,united kingdom,Webcam HD,11,64.75,712.25
+SO-10049,"Oct 16, 2026",Orbit Labs ,USA, usb-c hub ,4,USD 39.50,158.00
+SO-10071,"Oct 26, 2026",NORTHWIND TRADERS,us,Mechanical Keyboard,6,USD 89.99,539.94
+SO-10040,2026-10-02,blue harbor cafe ,UK, wireless mouse ,5,$24.90,124.50
+SO-10223,"Sep 06, 2026",Orbit Labs ,USA,Laptop Stand,11,USD 54.00,USD 594.00
+SO-10118,2026-10-15,Kestrel Outdoor,Germany, laptop stand ,12,USD 54.00,USD 648.00
+SO-10064,06/10/2026,Maple and Pine Studio,CA,Laptop Stand,6,54.00,324.00
+SO-10059,2026-07-16,Orbit Labs ,United States, mechanical keyboard ,7,89.99,629.93
+SO-10204,16/09/2026,Riverside Books,united kingdom,WEBCAM HD,5,64.75,323.75
+SO-10137,04/09/2026,Maple & Pine Studio,canada,LAPTOP STAND,11,54.00,594.00
+SO-10224,"Aug 23, 2026",BLUE HARBOR CAFE,United Kingdom,LAPTOP STAND,5,USD 54.00,USD 270.00
+SO-10140,2026-08-24,Northwind Traders.,U.S.,Webcam HD,9,USD 64.75,USD 582.75
+SO-10238,"Sep 18, 2026",Maple & Pine Studio,canada,WEBCAM HD,12,USD 64.75,$777.00
+SO-10239,09/08/2026,blue harbor cafe ,United Kingdom, usb-c hub ,8,39.50,$316.00
+SO-10077,"Oct 17, 2026",orbit labs,United States,WEBCAM HD,6,64.75,USD 388.50
+SO-10234,"Nov 23, 2026",Riverside Books,UK, laptop stand ,5,54.00,270.00
+SO-10230,2026-11-24, Riverside Books,UK,Wireless Mouse,2,24.90,$49.80
+SO-10058,"Aug 09, 2026",Blue Harbor Café,UK,USB-C HUB,7,39.50,USD 276.50
+SO-10114,"Oct 06, 2026",Maple and Pine Studio,canada,WIRELESS MOUSE,4,USD 24.90,99.60
+SO-10033,15/09/2026,Kestrel  Outdoor,Germany,Mechanical Keyboard,3,89.99,269.97
+SO-10136,14/10/2026,Maple and Pine Studio,CA,MECHANICAL KEYBOARD,4,89.99,USD 359.96
+SO-10101,"Sep 26, 2026", northwind traders,USA,LAPTOP STAND,7,USD 54.00,378.00
+SO-10138,"Jul 25, 2026", northwind traders,U.S., wireless mouse ,7,24.90,USD 174.30
+SO-10046,2026-11-08,Riverside books,UK,LAPTOP STAND,7,54.00,378.00
+SO-10031,30/08/2026,Northwind Traders,U.S., webcam hd ,2,64.75,129.50
+SO-10090,"Sep 16, 2026",Northwind Traders.,United States, mechanical keyboard ,12,89.99,"1,079.88"
+SO-10168,2026-10-23,MAPLE & PINE STUDIO,Canada,WEBCAM HD,5,64.75,$323.75
+SO-10211,2026-11-15,Orbit Labs,United States,Mechanical Keyboard,5,USD 89.99,USD 449.95
+SO-10220,05/07/2026,Orbit Labs ,United States,Wireless Mouse,4,24.90,$99.60
+SO-10170,2026-09-03,BLUE HARBOR CAFE,United Kingdom, webcam hd ,3,64.75,194.25
+SO-10175,"Aug 08, 2026",Northwind Traders.,USA,LAPTOP STAND,4,$54.00,USD 216.00
+SO-10021,"Aug 28, 2026",NORTHWIND TRADERS,USA,Webcam HD,9,64.75,$582.75
+SO-10202,"Aug 13, 2026",orbit labs,United States, webcam hd ,3,64.75,194.25
+SO-10097,22/08/2026, Riverside Books,UK,MECHANICAL KEYBOARD,1,89.99,89.99
+SO-10030,"Jul 13, 2026",Riverside books,UK,Laptop Stand,1,54.00,$54.00
+SO-10098,"Aug 31, 2026",NORTHWIND TRADERS,United States, wireless mouse ,11,24.90,273.90
+SO-10096,16/11/2026,Maple and Pine Studio,Canada,Webcam HD,1,USD 64.75,64.75
+SO-10108,24/07/2026,Blue Harbor Cafe,U.K., laptop stand ,4,54.00,216.00
+SO-10166,"Jul 26, 2026",Blue Harbor Cafe,U.K.,WIRELESS MOUSE,5,$24.90,124.50
+SO-10187,2026-10-18,kestrel outdoor,DE,MECHANICAL KEYBOARD,10,89.99,899.90
+SO-10165,2026-08-16, northwind traders,us,Laptop Stand,5,$54.00,$270.00
+SO-10212,2026-10-11,MAPLE & PINE STUDIO,canada,Laptop Stand,1,USD 54.00,USD 54.00
+SO-10035,"Nov 17, 2026",Kestrel  Outdoor,germany, usb-c hub ,8,39.50,USD 316.00
+SO-10197,2026-07-23,Orbit Labs ,United States, usb-c hub ,10,39.50,395.00
+SO-10047,20/08/2026,Northwind Traders.,USA, webcam hd ,9,USD 64.75,USD 582.75
+SO-10105,26/07/2026,Orbit Labs,United States,Webcam HD,6,$64.75,388.50
+SO-10074,26/09/2026,blue harbor cafe ,U.K.,Laptop Stand,5,$54.00,270.00
+SO-10009,2026-11-20,MAPLE & PINE STUDIO,CA,Mechanical Keyboard,5,$89.99,449.95
+SO-10121,"Oct 06, 2026",Kestrel  Outdoor,Germany, laptop stand ,10,$54.00,540.00
+SO-10018,2026-11-02,orbit labs,USA,Wireless Mouse,2,24.90,$49.80
+SO-10016,"Nov 07, 2026",Riverside Books,UK,LAPTOP STAND,11,$54.00,594.00
+SO-10139,"Sep 29, 2026",Riverside books,UK,WIRELESS MOUSE,7,USD 24.90,USD 174.30
+SO-10017,2026-07-05,Orbit Labs ,United States,Laptop Stand,8,54.00,$432.00
+SO-10180,"Jul 27, 2026",kestrel outdoor,DE,USB-C Hub,12,39.50,USD 474.00
+SO-10089,2026-07-16,Kestrel  Outdoor,germany, usb-c hub ,2,USD 39.50,79.00
+SO-10109,12/07/2026,Blue Harbor Cafe,United Kingdom,LAPTOP STAND,1,USD 54.00,54.00
+SO-10012,2026-08-26,orbit labs,United States,Mechanical Keyboard,6,89.99,539.94
+SO-10019,2026-10-17,kestrel outdoor,germany, webcam hd ,10,$64.75,USD 647.50
+SO-10149,"Nov 21, 2026",Orbit Labs ,USA,USB-C HUB,9,39.50,355.50
+SO-10056,2026-09-05,blue harbor cafe ,U.K.,MECHANICAL KEYBOARD,8,$89.99,USD 719.92
+SO-10191,2026-11-24,kestrel outdoor,DE,MECHANICAL KEYBOARD,2,USD 89.99,USD 179.98
+SO-10001,2026-09-09,Riverside Books,UK, wireless mouse ,1,24.90,24.90
+SO-10210,"Aug 25, 2026",Orbit Labs ,USA,Mechanical Keyboard,4,USD 89.99,359.96
+SO-10066,2026-08-09,Blue Harbor Café,United Kingdom, usb-c hub ,1,39.50,$39.50
+SO-10102,01/11/2026,blue harbor cafe ,U.K., mechanical keyboard ,9,89.99,809.91
+SO-10006,"Oct 01, 2026",Orbit Labs,USA,Laptop Stand,11,$54.00,USD 594.00
+SO-10186,17/11/2026,Maple and Pine Studio,Canada,Webcam HD,3,USD 64.75,USD 194.25
+SO-10079,"Nov 28, 2026",blue harbor cafe ,UK,Mechanical Keyboard,5,USD 89.99,$449.95
+SO-10207,07/09/2026,Blue Harbor Café,UK,Mechanical Keyboard,2,89.99,USD 179.98
+SO-10173,08/07/2026,Northwind Traders,United States,Laptop Stand,4,$54.00,216.00
+SO-10119,"Sep 14, 2026",blue harbor cafe ,UK,LAPTOP STAND,8,54.00,$432.00
+SO-10144,"Sep 22, 2026",kestrel outdoor,Germany,Laptop Stand,12,$54.00,$648.00
+SO-10134,2026-08-07,NORTHWIND TRADERS,United States, laptop stand ,10,USD 54.00,540.00
+SO-10145,21/07/2026,Orbit Labs ,United States,WIRELESS MOUSE,11,24.90,273.90
+SO-10219,"Nov 12, 2026",orbit labs,United States,Mechanical Keyboard,3,$89.99,269.97
+SO-10107,"Sep 20, 2026", Riverside Books,united kingdom, webcam hd ,7,64.75,453.25
+SO-10132,"Oct 24, 2026",Orbit Labs,USA, webcam hd ,2,USD 64.75,129.50
+SO-10034,07/11/2026,NORTHWIND TRADERS,United States,Webcam HD,4,$64.75,USD 259.00
+SO-10117,2026-10-21, Riverside Books,united kingdom, wireless mouse ,5,$24.90,124.50
+SO-10015,2026-10-25,kestrel outdoor,germany,MECHANICAL KEYBOARD,3,$89.99,269.97
+SO-10208,2026-09-02,Maple and Pine Studio,canada, webcam hd ,7,USD 64.75,$453.25
+SO-10115,"Jul 03, 2026", Riverside Books,UK, mechanical keyboard ,5,89.99,USD 449.95
+SO-10131,"Oct 16, 2026",Northwind Traders,USA,USB-C HUB,12,39.50,USD 474.00
+SO-10231,"Aug 17, 2026", northwind traders,USA,Mechanical Keyboard,8,USD 89.99,719.92
+SO-10024,19/10/2026,Northwind Traders.,us,WIRELESS MOUSE,11,24.90,273.90
+SO-10126,"Jul 26, 2026",Maple and Pine Studio,canada, usb-c hub ,6,USD 39.50,237.00

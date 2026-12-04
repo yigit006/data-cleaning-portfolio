@@ -1,0 +1,8 @@
+pandas>=2.0
+openpyxl>=3.1
+pdfplumber>=0.11
+pytest>=8.0
+# only needed to regenerate the sample data and images in tools/
+reportlab>=4.0
+matplotlib>=3.8
+pillow>=10.0
