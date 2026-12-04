@@ -118,7 +118,7 @@ def write_workbook(invoices: list[Invoice], out: Path) -> None:
                 li.cell(row=r, column=c).font = BODY
             r += 1
     last = r - 1
-    for col, w in zip("ABCDEFG", [12, 12, 26, 30, 6, 11, 11]):
+    for col, w in zip("ABCDEFG", [15, 16, 27, 31, 8, 14, 13]):
         li.column_dimensions[col].width = w
     li.freeze_panes = "A2"
     li.auto_filter.ref = f"A1:G{last}"

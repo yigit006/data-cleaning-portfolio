@@ -193,7 +193,7 @@ def write_workbook(df: pd.DataFrame, log: CleaningLog, out: Path) -> None:
             for c in range(1, len(headers) + 1):
                 ws.cell(row=i, column=c).fill = REVIEW_FILL
     last = len(df) + 1
-    for col, width in zip("ABCDEFGHIJK", [11, 12, 9, 22, 10, 21, 6, 11, 13, 12, 27]):
+    for col, width in zip("ABCDEFGHIJK", [13, 15, 11, 24, 12, 22, 8, 14, 16, 14, 29]):
         ws.column_dimensions[col].width = width
     ws.freeze_panes = "A2"
     ws.auto_filter.ref = f"A1:K{last}"
